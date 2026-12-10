@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Вставьте сюда мета-тег подтверждения из Google Search Console: -->
+  <!-- <meta name="google-site-verification" content="ВАШ_КОД_ИЗ_SEARCH_CONSOLE" /> -->
+
+  <title>AndreyFerral — Open Source Projects (AI, Audio, Local LLM, RL)</title>
+  <meta
+    name="description"
+    content="Open-source проекты AndreyFerral на GitHub: FiiO K11 R2R Control (M79 firmware, LCD & RGB), OmniVoice Vulkan TTS/ASR studio, offline RU-EN translator for DeepSeek Harness (0 MB VRAM), Snake Neural Lab (PyTorch PPO/DQN)."
+  />
+  <meta
+    name="keywords"
+    content="AndreyFerral, fiio-k11-r2r-control, Omnivoice-Vulkan, dsh-plugin-translator-ru, snake_neural_lab, FiiO K11 R2R, OmniVoice Vulkan, DeepSeek Harness, PyTorch Snake PPO DQN"
+  />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://andreyferral.github.io/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://andreyferral.github.io/" />
+  <meta property="og:title" content="AndreyFerral — Open Source Projects" />
+  <meta
+    property="og:description"
+    content="Open-source инструменты: FiiO K11 R2R Control, OmniVoice-Vulkan TTS/ASR, dsh-plugin-translator-ru (DeepSeek Harness), Snake Neural Lab (PyTorch RL)."
+  />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="AndreyFerral — Open Source Projects" />
+  <meta
+    name="twitter:description"
+    content="FiiO K11 R2R Control, OmniVoice-Vulkan, dsh-plugin-translator-ru, Snake Neural Lab."
+  />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://andreyferral.github.io/#person",
+        "name": "AndreyFerral",
+        "url": "https://andreyferral.github.io/",
+        "sameAs": [
+          "https://github.com/AndreyFerral"
+        ]
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "fiio-k11-r2r-control",
+        "codeRepository": "https://github.com/AndreyFerral/fiio-k11-r2r-control",
+        "programmingLanguage": "C#",
+        "operatingSystem": "Windows",
+        "author": { "@id": "https://andreyferral.github.io/#person" },
+        "description": "Windows hotkey output switcher (PO to LO SE, fixed LO removed), custom 14-segment LCD (Cyrillic, animations, screen-off) and 3-zone RGB lighting control for FiiO K11 R2R (M79 firmware).",
+        "keywords": ["FiiO K11 R2R", "M79", "R2R DAC", "Windows hotkeys", "14-segment LCD", "RGB control", "custom firmware"]
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "Omnivoice-Vulkan",
+        "codeRepository": "https://github.com/AndreyFerral/Omnivoice-Vulkan",
+        "programmingLanguage": "Python",
+        "author": { "@id": "https://andreyferral.github.io/#person" },
+        "description": "Local web studio for speech synthesis and voice cloning based on OmniVoice (C++ / GGML Vulkan) with Russian preprocessing (ru-normalizr, RUAccent), built-in ASR (GigaAM v3 + Whisper Turbo), and MCP server.",
+        "keywords": ["OmniVoice", "Vulkan", "GGML", "TTS", "voice cloning", "ru-normalizr", "RUAccent", "GigaAM v3", "Whisper Turbo", "MCP server"]
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "dsh-plugin-translator-ru",
+        "codeRepository": "https://github.com/AndreyFerral/dsh-plugin-translator-ru",
+        "programmingLanguage": "JavaScript",
+        "author": { "@id": "https://andreyferral.github.io/#person" },
+        "description": "Offline RU-EN streaming translator plugin for DeepSeek Harness (CPU-only, 0 MB VRAM, Qwen3.8-Flash-Next-Coder). Translates Russian prompts to English for local LLMs and streams responses back to Russian while preserving code and Markdown tables.",
+        "keywords": ["DeepSeek Harness", "DSH plugin", "offline translator", "RU EN", "CPU only", "0 MB VRAM", "Qwen3.8-Flash-Next-Coder", "llama.cpp"]
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "snake_neural_lab",
+        "codeRepository": "https://github.com/AndreyFerral/snake_neural_lab",
+        "programmingLanguage": "Python",
+        "author": { "@id": "https://andreyferral.github.io/#person" },
+        "description": "PyTorch reinforcement learning lab (PPO + DQN + MinGRU) that learns to beat Snake up to 97/97 without search, featuring a live web interface, neural network graph, and real-time 19x19 egocentric vision map.",
+        "keywords": ["PyTorch", "Reinforcement Learning", "PPO", "DQN", "MinGRU", "Snake AI", "neural network visualization"]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #0d1117;
+      --surface: #161b22;
+      --border: #30363d;
+      --border-hover: #58a6ff;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+      --tag-bg: #1f2937;
+      --tag-text: #93c5fd;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+
+    header {
+      margin-bottom: 40px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 10px 0 0;
+      color: var(--muted);
+      max-width: 720px;
+    }
+
+    .profile-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text);
+      text-decoration: none;
+      background: var(--surface);
+      font-weight: 500;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .profile-link:hover {
+      border-color: var(--border-hover);
+      color: var(--accent);
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      margin: 0 0 20px;
+      color: var(--text);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+      gap: 20px;
+    }
+
+    @media (max-width: 480px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .card:hover {
+      border-color: var(--border-hover);
+      transform: translateY(-2px);
+    }
+
+    .card-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      margin: 0;
+      font-size: 1.15rem;
+    }
+
+    .card h3 a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .card h3 a:hover {
+      text-decoration: underline;
+    }
+
+    .lang {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.85rem;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .dot-py { background: #3572A5; }
+    .dot-cs { background: #178600; }
+    .dot-js { background: #f1e05a; }
+
+    .desc {
+      margin: 0 0 10px;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+
+    .desc-en {
+      margin: 0 0 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: auto;
+      margin-bottom: 16px;
+    }
+
+    .tag {
+      font-size: 0.78rem;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--tag-bg);
+      color: var(--tag-text);
+    }
+
+    .repo-btn {
+      align-self: flex-start;
+      font-size: 0.88rem;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .repo-btn:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="header-top">
+        <h1>AndreyFerral</h1>
+        <a class="profile-link" href="https://github.com/AndreyFerral" rel="me">
+          GitHub Profile &rarr;
+        </a>
+      </div>
+      <p class="subtitle">
+        Open-source проекты: локальный ИИ (TTS/ASR на Vulkan, офлайн-перевод для LLM, обучение с подкреплением на PyTorch) и утилиты для аудио-железа.
+      </p>
+    </header>
+
+    <main>
+      <h2>Pinned Repositories</h2>
+
+      <section class="grid" aria-label="Open-source repositories">
+        <article class="card">
+          <div class="card-header">
+            <h3>
+              <a href="https://github.com/AndreyFerral/fiio-k11-r2r-control">fiio-k11-r2r-control</a>
+            </h3>
+            <span class="lang"><span class="dot dot-cs"></span>C#</span>
+          </div>
+          <p class="desc">
+            Управление FiiO K11 R2R (прошивка M79) с Windows: переключение выходов PO &harr; LO SE по горячим клавишам без фиксированного LO, кастомный 14-сегментный LCD (кириллица, анимации, автоотключение экрана) и 3-зонная RGB-подсветка.
+          </p>
+          <p class="desc-en">
+            Windows hotkey output switcher (PO &harr; LO SE, fixed LO removed), custom 14-seg LCD (Cyrillic, animations, screen-off) &amp; 3-zone RGB for FiiO K11 R2R (M79).
+          </p>
+          <div class="tags">
+            <span class="tag">fiio-k11-r2r</span>
+            <span class="tag">r2r-dac</span>
+            <span class="tag">firmware-m79</span>
+            <span class="tag">hotkeys</span>
+            <span class="tag">lcd-display</span>
+            <span class="tag">rgb-control</span>
+          </div>
+          <a class="repo-btn" href="https://github.com/AndreyFerral/fiio-k11-r2r-control">
+            Открыть на GitHub &rarr;
+          </a>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h3>
+              <a href="https://github.com/AndreyFerral/Omnivoice-Vulkan">Omnivoice-Vulkan</a>
+            </h3>
+            <span class="lang"><span class="dot dot-py"></span>Python</span>
+          </div>
+          <p class="desc">
+            Локальная веб-студия синтеза и клонирования речи на базе OmniVoice (C++ / GGML Vulkan) с русской предобработкой (ru-normalizr, RUAccent), встроенным ASR (GigaAM v3 + Whisper Turbo) и MCP-сервером.
+          </p>
+          <p class="desc-en">
+            Local web studio for TTS &amp; voice cloning powered by OmniVoice (C++ / GGML Vulkan) with Russian text normalization &amp; accentuation, GigaAM v3 / Whisper Turbo ASR, and MCP App player.
+          </p>
+          <div class="tags">
+            <span class="tag">omnivoice</span>
+            <span class="tag">vulkan</span>
+            <span class="tag">ggml</span>
+            <span class="tag">tts</span>
+            <span class="tag">voice-cloning</span>
+            <span class="tag">gigaam</span>
+            <span class="tag">whisper</span>
+            <span class="tag">mcp-server</span>
+          </div>
+          <a class="repo-btn" href="https://github.com/AndreyFerral/Omnivoice-Vulkan">
+            Открыть на GitHub &rarr;
+          </a>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h3>
+              <a href="https://github.com/AndreyFerral/dsh-plugin-translator-ru">dsh-plugin-translator-ru</a>
+            </h3>
+            <span class="lang"><span class="dot dot-js"></span>JavaScript</span>
+          </div>
+          <p class="desc">
+            Офлайн-переводчик RU &#x21c4; EN для DeepSeek Harness (CPU, 0 МБ VRAM, Qwen3.8-Flash-Next-Coder). Переводит ваш промпт на английский для модели, а её ответ на лету возвращает по-русски — без поломки кода и таблиц.
+          </p>
+          <p class="desc-en">
+            Offline RU &#x21c4; EN streaming translator plugin for DeepSeek Harness (CPU-only, 0 MB VRAM). Sends English prompts to local coder LLMs and streams Russian answers back while preserving code blocks and Markdown tables.
+          </p>
+          <div class="tags">
+            <span class="tag">deepseek-harness</span>
+            <span class="tag">dsh-plugin</span>
+            <span class="tag">offline-translator</span>
+            <span class="tag">cpu-only</span>
+            <span class="tag">llama-cpp</span>
+            <span class="tag">russian-english</span>
+          </div>
+          <a class="repo-btn" href="https://github.com/AndreyFerral/dsh-plugin-translator-ru">
+            Открыть на GitHub &rarr;
+          </a>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h3>
+              <a href="https://github.com/AndreyFerral/snake_neural_lab">snake_neural_lab</a>
+            </h3>
+            <span class="lang"><span class="dot dot-py"></span>Python</span>
+          </div>
+          <p class="desc">
+            Нейросеть на PyTorch (PPO + DQN), которая сама учится проходить «Змейку» до 97/97 без перебора ходов — с веб-интерфейсом, живым графом нейронов и картой обзора 19&times;19 в реальном времени.
+          </p>
+          <p class="desc-en">
+            PyTorch Reinforcement Learning lab (PPO + DQN + MinGRU) for Snake AI achieving 97/97 without lookahead, with live web visualization, active neuron graph, and 19&times;19 egocentric vision map.
+          </p>
+          <div class="tags">
+            <span class="tag">pytorch</span>
+            <span class="tag">reinforcement-learning</span>
+            <span class="tag">ppo</span>
+            <span class="tag">dqn</span>
+            <span class="tag">snake-ai</span>
+            <span class="tag">mingru</span>
+          </div>
+          <a class="repo-btn" href="https://github.com/AndreyFerral/snake_neural_lab">
+            Открыть на GitHub &rarr;
+          </a>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <span>&copy; AndreyFerral</span>
+      <span>
+        <a href="https://github.com/AndreyFerral">github.com/AndreyFerral</a>
+      </span>
+    </footer>
+  </div>
+</body>
+</html>
